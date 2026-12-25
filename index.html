@@ -1,177 +1,150 @@
-<!DOCTYPE html>
-<html lang="fa" dir="rtl"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>دستیار مهدی بیزیکسر</title><script src="https://js.puter.com/v2/"></script>
-<style>
+<!DOCTYPE html><html lang="fa" dir="rtl"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>دستیار</title><script src="https://js.puter.com/v2/"></script><style>
 *{box-sizing:border-box}body{margin:0;font-family:Tahoma,sans-serif;background:#0f172a;color:#e2e8f0;height:100dvh;display:flex;flex-direction:column;overflow:hidden}
-header{padding:7px;background:#1e293b;border-bottom:1px solid #334155;display:flex;flex-wrap:wrap;gap:4px;justify-content:space-between;align-items:center}
-header b{font-size:12px}.btn{background:#334155;color:#fff;border:0;padding:5px 7px;border-radius:7px;font-family:inherit;font-size:11px;cursor:pointer}.p{background:#4f46e5}.g{background:#15803d}.o{background:#d97706}
-#chat{flex:1;overflow-y:auto;padding:9px;display:flex;flex-direction:column;gap:7px}
-.m{max-width:90%;padding:8px 11px;border-radius:13px;line-height:1.7;font-size:13px;white-space:pre-wrap;word-break:break-word}
-.u{align-self:flex-start;background:#4f46e5;color:#fff}.b{align-self:flex-end;background:#1e293b;border:1px solid #334155}
-.b a{color:#7dd3fc;font-weight:bold}.b img{max-width:100%;border-radius:8px;margin-top:6px;display:block}
-#bar{display:flex;gap:5px;padding:7px;background:#1e293b;border-top:1px solid #334155}#inp{flex:1;padding:9px;border-radius:9px;border:1px solid #334155;background:#0f172a;color:#fff;font-size:13px;font-family:inherit}
-#send{padding:9px 12px;border-radius:9px;border:0;background:#4f46e5;color:#fff;font-family:inherit;cursor:pointer}
-.modal{display:none;position:fixed;inset:0;background:rgba(0,0,0,.8);z-index:20;align-items:center;justify-content:center;padding:10px}
-.modal.on{display:flex}.box{background:#1e293b;border:1px solid #334155;border-radius:14px;padding:12px;width:100%;max-width:400px;max-height:88dvh;overflow-y:auto;display:flex;flex-direction:column}
-.tg{background:linear-gradient(135deg,#4f46e5,#9333ea);margin:-12px -12px 10px;padding:14px;border-radius:14px 14px 0 0;text-align:center}
-.tg h3{margin:0;font-size:16px;color:#fff}.tg p{margin:3px 0 0;font-size:11px;color:#e0e7ff}
-.fld{margin-bottom:8px}.fld label{display:block;font-size:11px;color:#94a3b8;margin-bottom:3px}
-.fld input,.fld select{width:100%;padding:9px;border-radius:9px;border:1px solid #334155;background:#0f172a;color:#fff;font-family:inherit;font-size:13px}
-.it{background:#0f172a;border:1px solid #334155;border-radius:9px;padding:7px;margin-top:5px;font-size:12px}
-.dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:#22c55e;margin-left:4px}
-.gbox{flex:1;overflow-y:auto;background:#0f172a;border:1px solid #334155;border-radius:9px;padding:7px;min-height:180px;max-height:42dvh;display:flex;flex-direction:column;gap:5px}
-.gm{background:#1e293b;padding:6px 9px;border-radius:9px;font-size:12px;border-right:3px solid #4f46e5}.gm b{color:#7dd3fc}.gm small{color:#94a3b8;font-size:10px}
-.grow{display:flex;gap:5px;margin-top:6px}.grow input{flex:1;padding:8px;border-radius:7px;border:1px solid #334155;background:#0f172a;color:#fff;font-family:inherit;font-size:12px}
-.row{display:flex;gap:5px;margin-top:5px}.open{background:#4f46e5;color:#fff;border:0;padding:4px 7px;border-radius:6px;font-size:11px;cursor:pointer}.del{background:#b91c1c;color:#fff;border:0;padding:4px 7px;border-radius:6px;font-size:11px;cursor:pointer}
+header{padding:6px;background:#1e293b;border-bottom:1px solid #334155;display:flex;flex-wrap:wrap;gap:4px;justify-content:space-between;align-items:center}
+header b{font-size:12px}.b{background:#334155;color:#fff;border:0;padding:5px 7px;border-radius:7px;font-family:inherit;font-size:11px;cursor:pointer}.p{background:#4f46e5}.g{background:#15803d}.o{background:#d97706}
+#c{flex:1;overflow-y:auto;padding:8px;display:flex;flex-direction:column;gap:6px}.m{max-width:90%;padding:8px 10px;border-radius:13px;line-height:1.7;font-size:13px;white-space:pre-wrap;word-break:break-word;cursor:pointer}.u{align-self:flex-start;background:#4f46e5;color:#fff}.b2{align-self:flex-end;background:#1e293b;border:1px solid #334155}a{color:#7dd3fc}
+.rq{border-right:3px solid #4f46e5;padding:3px 6px;margin-bottom:4px;font-size:11px;color:#94a3b8;background:rgba(0,0,0,.2)}
+.rb{display:none;background:#1e293b;padding:5px 7px;font-size:12px;border-top:1px solid #334155;justify-content:space-between;align-items:center}.rb.on{display:flex}.rb button{background:0;border:0;color:#ef4444;font-size:15px}
+#bar{display:flex;gap:5px;padding:6px;background:#1e293b;border-top:1px solid #334155}#inp{flex:1;padding:8px;border-radius:8px;border:1px solid #334155;background:#0f172a;color:#fff;font-size:13px;font-family:inherit}#send{padding:8px 11px;border-radius:8px;border:0;background:#4f46e5;color:#fff;font-family:inherit;cursor:pointer}
+.modal{display:none;position:fixed;inset:0;background:rgba(0,0,0,.8);z-index:20;align-items:center;justify-content:center;padding:9px}.modal.on{display:flex}
+.box{background:#1e293b;border:1px solid #334155;border-radius:13px;padding:11px;width:100%;max-width:390px;max-height:88dvh;overflow-y:auto;display:flex;flex-direction:column}
+.tg{background:linear-gradient(135deg,#4f46e5,#9333ea);margin:-11px -11px 9px;padding:12px;border-radius:13px 13px 0 0;text-align:center}.tg h3{margin:0;font-size:15px;color:#fff}
+.f{margin-bottom:7px}.f label{display:block;font-size:11px;color:#94a3b8;margin-bottom:3px}.f input,.f select{width:100%;padding:8px;border-radius:8px;border:1px solid #334155;background:#0f172a;color:#fff;font-family:inherit;font-size:13px}
+.it{background:#0f172a;border:1px solid #334155;border-radius:8px;padding:6px;margin-top:5px;font-size:12px}.dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:#22c55e;margin-left:4px}
+.vip{background:linear-gradient(135deg,#f59e0b,#ef4444);color:#fff;padding:1px 5px;border-radius:4px;font-size:10px;font-weight:bold;margin-right:3px}
+.gb{flex:1;overflow-y:auto;background:#0f172a;border:1px solid #334155;border-radius:8px;padding:6px;min-height:170px;max-height:42dvh;display:flex;flex-direction:column;gap:5px}
+.gm{background:#1e293b;padding:6px 8px;border-radius:8px;font-size:12px;border-right:3px solid #4f46e5;cursor:pointer}.gm b{color:#7dd3fc}.gm small{color:#94a3b8;font-size:10px}
+.gr{display:flex;gap:5px;margin-top:5px}.gr input{flex:1;padding:8px;border-radius:7px;border:1px solid #334155;background:#0f172a;color:#fff;font-family:inherit;font-size:12px}
+.rw{display:flex;gap:5px;margin-top:5px;flex-wrap:wrap}.op{background:#4f46e5;color:#fff;border:0;padding:4px 7px;border-radius:6px;font-size:11px;cursor:pointer}.dl{background:#b91c1c;color:#fff;border:0;padding:4px 7px;border-radius:6px;font-size:11px;cursor:pointer}
+.vb{background:#d97706;color:#fff;border:0;padding:4px 7px;border-radius:6px;font-size:11px;cursor:pointer}.vb.on{background:#16a34a}
 </style></head><body>
 <header><b>🤖 دستیار مهدی بیزیکسر</b><div>
-<button class="btn p" onclick="newChat()">➕ جدید</button>
-<button class="btn" onclick="openBox()">📂 گفتگوها</button>
-<button class="btn p" onclick="openGroup()">💬 گپ</button>
-<button class="btn g" id="onlineBtn" onclick="openOnline()">🟢 آنلاین (0)</button>
-<button class="btn o" onclick="openOwner()">👑 مالک</button>
-<button class="btn" onclick="logoutUser()">🚪</button>
+<button class="b p" onclick="nC()">➕</button><button class="b" onclick="oB()">📂</button><button class="b p" onclick="oG()">💬</button><button class="b g" id="ob" onclick="oOn()">🟢 (0)</button><button class="b o" onclick="oOw()">👑</button><button class="b" onclick="lU()">🚪</button>
 </div></header>
-<div id="chat"></div>
+<div id="c"></div>
+<div class="rb" id="rb"><span id="rt">↩</span><button onclick="cR()">✕</button></div>
 <div id="bar"><input id="inp" placeholder="سوالی درباره مهدی بیزیکسر بپرس..." autocomplete="off"><button id="send" onclick="ask()">ارسال</button></div>
 
-<div class="modal" id="regModal"><div class="box">
-<div class="tg"><h3>✨ دستیار مهدی بیزیکسر ✨</h3><p>یه بار ثبت‌نام کن، دیگه نمی‌پرسه!</p></div>
-<div class="fld"><label>اسم (فارسی یا انگلیسی)</label><input id="regName" placeholder="مثلاً علی / Ali"></div>
-<div class="fld"><label>شماره موبایل (فقط برای مالک ثبت می‌شود)</label><input id="regPhone" placeholder="09123456789" inputmode="tel"></div>
-<div class="fld"><label>تیم</label><select id="regTeam">
-<option value="تیم مهدی بیزیکسر">تیم مهدی بیزیکسر 🔥</option>
-<option value="تیم گوجی">تیم گوجی 😂</option>
-<option value="تیم فریبرز">تیم فریبرز 😎</option>
-<option value="تیم بیزی‌فن‌ها">تیم بیزی‌فن‌ها 👑</option>
-</select></div>
-<button class="btn p" style="width:100%;padding:10px;font-size:14px" onclick="doRegister()">🚀 ورود به چت</button>
-</div></div>
+<div class="modal" id="rm"><div class="box"><div class="tg"><h3>✨ دستیار مهدی بیزیکسر ✨</h3></div>
+<div class="f"><label>اسم</label><input id="rn" placeholder="علی / Ali"></div>
+<div class="f"><label>شماره موبایل (فقط مالک)</label><input id="rp" placeholder="09123456789" inputmode="tel"></div>
+<div class="f"><label>تیم</label><select id="rtm"><option value="تیم مهدی بیزیکسر">تیم مهدی 🔥</option><option value="تیم گوجی">تیم گوجی 😂</option><option value="تیم فریبرز">تیم فریبرز 😎</option><option value="تیم بیزی‌فن‌ها">تیم بیزی‌فن‌ها 👑</option></select></div>
+<button class="b p" style="width:100%;padding:9px;font-size:14px" onclick="dR()">🚀 ورود</button></div></div>
 
-<div class="modal" id="box"><div class="box">
-<h3 style="margin:0 0 6px;color:#7dd3fc">📂 گفتگوها</h3><div id="list"></div>
-<button class="btn p" style="width:100%;margin-top:6px;padding:8px" onclick="newChat();closeModals()">➕ گفتگوی جدید</button>
-<button class="btn" style="width:100%;margin-top:5px;padding:8px" onclick="closeModals()">بستن ✕</button>
-</div></div>
+<div class="modal" id="box"><div class="box"><h3 style="margin:0 0 5px;color:#7dd3fc">📂 گفتگوها</h3><div id="list"></div>
+<button class="b p" style="width:100%;margin-top:5px;padding:8px" onclick="nC();CM()">➕ جدید</button><button class="b" style="width:100%;margin-top:4px;padding:8px" onclick="CM()">بستن ✕</button></div></div>
 
-<div class="modal" id="groupModal"><div class="box">
-<h3 style="margin:0 0 6px;color:#7dd3fc">💬 گپ گروهی</h3>
-<div class="gbox" id="gbox"></div>
-<div class="grow"><input id="gmsg" placeholder="پیامت رو بنویس..."><button class="btn p" onclick="sendGroup()">ارسال</button></div>
-<button class="btn" style="width:100%;margin-top:6px;padding:8px" onclick="closeModals()">بستن ✕</button>
-</div></div>
+<div class="modal" id="gm"><div class="box"><h3 style="margin:0 0 5px;color:#7dd3fc">💬 گپ گروهی (روی پیام بزن)</h3><div class="gb" id="gb"></div>
+<div class="gr"><input id="gi" placeholder="پیامت..." onkeydown="if(event.key==='Enter')sG()"><button class="b p" onclick="sG()">ارسال</button></div>
+<div id="grb" style="display:none;background:#0f172a;padding:5px;font-size:11px;border-radius:6px;margin-top:5px;justify-content:space-between;align-items:center"><span id="grt"></span><button onclick="cGR()" style="background:0;border:0;color:#ef4444">✕</button></div>
+<button class="b" style="width:100%;margin-top:5px;padding:8px" onclick="CM()">بستن ✕</button></div></div>
 
-<div class="modal" id="onlineModal"><div class="box">
-<h3 style="margin:0 0 6px;color:#22c55e">🟢 آنلاین‌ها</h3><div id="onlineList"></div>
-<button class="btn" style="width:100%;margin-top:6px;padding:8px" onclick="closeModals()">بستن ✕</button>
-</div></div>
+<div class="modal" id="om"><div class="box"><h3 style="margin:0 0 5px;color:#22c55e">🟢 آنلاین‌ها</h3><div id="ol"></div>
+<button class="b" style="width:100%;margin-top:5px;padding:8px" onclick="CM()">بستن ✕</button></div></div>
 
-<div class="modal" id="ownerModal"><div class="box">
-<h3 style="margin:0 0 6px;color:#facc15">👑 پنل مالک</h3>
-<div id="ownerAuth"><div class="fld"><label>رمز مالک (1234)</label><input id="ownerPass" type="password" placeholder="1234"></div>
-<button class="btn p" style="width:100%;padding:8px" onclick="checkOwner()">ورود</button></div>
-<div id="ownerBody" style="display:none"><div style="font-size:11px;color:#94a3b8;margin-bottom:5px">شماره‌ها فقط اینجا دیده می‌شود:</div>
-<div id="ownerList"></div><button class="btn p" style="width:100%;margin-top:6px;padding:8px" onclick="loadOwner()">🔄 بروزرسانی</button></div>
-<button class="btn" style="width:100%;margin-top:5px;padding:8px" onclick="closeModals()">بستن ✕</button>
-</div></div>
+<div class="modal" id="owm"><div class="box"><h3 style="margin:0 0 5px;color:#facc15">👑 پنل مالک</h3>
+<div id="oa"><div class="f"><label>رمز مالک</label><input id="op" type="password"></div><button class="b p" style="width:100%;padding:8px" onclick="cOw()">ورود</button></div>
+<div id="obd" style="display:none"><div style="font-size:11px;color:#94a3b8;margin-bottom:5px">📱 شماره‌ها + ویژه:</div><div id="olist"></div>
+<button class="b p" style="width:100%;margin-top:5px;padding:8px" onclick="lOw()">🔄 بروزرسانی</button></div>
+<button class="b" style="width:100%;margin-top:4px;padding:8px" onclick="CM()">بستن ✕</button></div></div>
 
 <script>
-const chat=document.getElementById('chat'),inp=document.getElementById('inp'),send=document.getElementById('send'),SK='bz11_state';
-const OT='mahdi_owner_1404',NT='mahdi_online_1404',GT='mahdi_group_1404',PASS='1234';
-let st={chats:[],active:null},cache={},user=null,hb=null,ot=null,gt=null,gCache=[];
-try{cache=JSON.parse(localStorage.getItem('bz11_cache')||'{}')}catch(e){}
-try{st=JSON.parse(localStorage.getItem(SK)||'{"chats":[],"active":null}')}catch(e){}
-try{const u=JSON.parse(localStorage.getItem('bz_user')||'null');if(u&&u.name&&u.phone)user=u}catch(e){}
-if(!user&&st.user&&st.user.phone)user=st.user;
-if(!user&&window.name){try{const w=JSON.parse(window.name);if(w.bz_user&&w.bz_user.phone)user=w.bz_user}catch(e){}}
-if(user){try{window.name=JSON.stringify({bz_user:user})}catch(e){}}
-const esc=s=>String(s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
-const normQ=q=>q.replace(/[؟?.,!،؛\s]+/g,' ').trim().toLowerCase();
-function closeModals(){document.querySelectorAll('.modal').forEach(m=>m.classList.remove('on'))}
-function saveCache(){try{localStorage.setItem('bz11_cache',JSON.stringify(cache))}catch(e){}}
-function save(){if(user)st.user=user;try{localStorage.setItem(SK,JSON.stringify(st))}catch(e){}}
-function cur(){let c=st.chats.find(x=>x.id===st.active);if(!c){c={id:'c'+Date.now(),title:'گفتگوی جدید',at:new Date().toLocaleString('fa-IR'),msgs:[]};st.chats.unshift(c);st.active=c.id}return c}
-function add(t,cls,html=false,saveIt=true){const d=document.createElement('div');d.className='m '+cls;if(html)d.innerHTML=t;else d.textContent=t;chat.appendChild(d);chat.scrollTop=chat.scrollHeight;if(saveIt){const c=cur();if(!c.msgs.length&&cls==='u')c.title=String(t).slice(0,30);c.msgs.push({t,cls,html});save()}return d}
-function show(){chat.innerHTML='';const c=cur();if(!c.msgs.length)add('سلام! 👋 من دستیار مخصوص مهدی بیزیکسر هستم. هر سوالی درباره خودش، گوجی، فریبرز یا ویدیوهاش بپرس.','b',false,false);else c.msgs.forEach(m=>add(m.t,m.cls,m.html,false))}
-function newChat(){st.chats.unshift({id:'c'+Date.now(),title:'گفتگوی جدید',at:new Date().toLocaleString('fa-IR'),msgs:[]});st.active=st.chats[0].id;save();show();closeModals()}
-function openBox(){const l=document.getElementById('list');l.innerHTML='';if(!st.chats.length)l.innerHTML='<div style="color:#94a3b8">هنوز گفتگویی نیست.</div>';st.chats.forEach(c=>{const d=document.createElement('div');d.className='it';d.innerHTML='<b>📁 '+esc(c.title)+'</b><br><small>🕒 '+esc(c.at||'')+' | پیام‌ها: '+c.msgs.length+'</small><div class="row"><button class="open" onclick="openChat(\''+c.id+'\')">باز کردن</button><button class="del" onclick="delChat(\''+c.id+'\')">حذف</button></div>';l.appendChild(d)});document.getElementById('box').classList.add('on')}
-function openChat(id){st.active=id;save();show();closeModals()}
-function delChat(id){st.chats=st.chats.filter(x=>x.id!==id);if(st.active===id)st.active=st.chats[0]?.id||null;save();openBox();if(!st.active)newChat();else show()}
-
-async function nSend(t,o){try{await fetch('https://ntfy.sh/'+t,{method:'POST',body:JSON.stringify(o)})}catch(e){}}
-async function nFetch(t,s){try{const r=await fetch('https://ntfy.sh/'+t+'/json?poll=1'+(s?'&since='+s:''));if(!r.ok)return[];const x=await r.text();return x.split('\n').filter(Boolean).map(l=>{try{return JSON.parse(JSON.parse(l).message)}catch(e){return null}}).filter(Boolean)}catch(e){return[]}}
-function startPresence(){if(!user)return;const beat=()=>nSend(NT,{id:user.id,name:user.name,team:user.team,ts:Date.now()});beat();clearInterval(hb);hb=setInterval(beat,12000);refreshOnline();clearInterval(ot);ot=setInterval(refreshOnline,9000)}
-async function refreshOnline(){const l=await nFetch(NT,'40s'),now=Date.now(),s=new Set();l.forEach(x=>{if(x&&x.id&&now-(x.ts||0)<40000)s.add(x.id)});if(user)s.add(user.id);document.getElementById('onlineBtn').textContent='🟢 آنلاین ('+s.size+')'}
-async function openOnline(){document.getElementById('onlineModal').classList.add('on');const b=document.getElementById('onlineList'),l=await nFetch(NT,'40s'),now=Date.now(),m=new Map();l.forEach(x=>{if(x&&x.id&&now-(x.ts||0)<40000)m.set(x.id,x)});if(user&&!m.has(user.id))m.set(user.id,{name:user.name,team:user.team});b.innerHTML='';if(!m.size){b.innerHTML='<div style="color:#94a3b8">کسی آنلاین نیست.</div>';return}m.forEach(u=>{const d=document.createElement('div');d.className='it';d.innerHTML='<span class="dot"></span><b>'+esc(u.name)+'</b><br><small>'+esc(u.team||'')+'</small>';b.appendChild(d)})}
-
-function openGroup(){document.getElementById('groupModal').classList.add('on');loadGroup();clearInterval(gt);gt=setInterval(loadGroup,4000)}
-async function loadGroup(){const box=document.getElementById('gbox'),rem=await nFetch(GT,'1h'),m=new Map();[...gCache,...rem].forEach(x=>{if(x&&x.text)m.set((x.id||'')+'_'+(x.ts||0),x)});gCache=[...m.values()].sort((a,b)=>(a.ts||0)-(b.ts||0));box.innerHTML='';if(!gCache.length){box.innerHTML='<div style="color:#94a3b8;font-size:12px">هنوز پیامی نیست. اولین نفر باش!</div>';return}gCache.forEach(x=>{const d=document.createElement('div');d.className='gm';d.innerHTML='<b>'+esc(x.name)+'</b> <small>('+esc(x.team||'')+')</small><br>'+esc(x.text);box.appendChild(d)});box.scrollTop=box.scrollHeight}
-async function sendGroup(){if(!user){alert('اول ثبت نام کن');return}const el=document.getElementById('gmsg'),txt=el.value.trim();if(!txt)return;el.value='';const msg={id:user.id,name:user.name,team:user.team,text:txt,ts:Date.now()};gCache.push(msg);loadGroup();await nSend(GT,msg)}
-
-function doRegister(){
- const name=document.getElementById('regName').value.trim(),phone=document.getElementById('regPhone').value.trim(),team=document.getElementById('regTeam').value;
- if(name.length<2){alert('اسمت رو کامل بنویس');return}
- if(!/^\d{10,11}$/.test(phone)){alert('شماره موبایل معتبر وارد کن (مثلاً 09123456789)');return}
- user={id:'u_'+Date.now(),name,phone,team};
- st.user=user;
- localStorage.setItem('bz_user',JSON.stringify(user));
- try{window.name=JSON.stringify({bz_user:user})}catch(e){}
- save();
- nSend(OT,{name,phone,team,ts:Date.now()});
- closeModals();
- document.getElementById('regModal').classList.remove('on');
- startPresence();
- alert('✅ ثبت‌نام ذخیره شد! از این به بعد دیگه نمی‌پرسه.');
+const $=id=>document.getElementById(id),C=$('c'),K='b12';
+const OT='mahdi_owner_1405',NT='mahdi_online_1405',GT='mahdi_group_1405',VT='mahdi_vip_1405',PW='Bizixer#Admin@1404!Mahdi';
+let st={chats:[],active:null},ca={},u=null,hb,ot,gt,gc=[],vs=new Set(),rp=null,grp=null;
+try{ca=JSON.parse(localStorage.getItem(K+'c')||'{}')}catch(e){}
+try{st=JSON.parse(localStorage.getItem(K)||'{"chats":[],"active":null}')}catch(e){}
+try{const x=JSON.parse(localStorage.getItem('bz_user')||'null');if(x&&x.name&&x.phone)u=x}catch(e){}
+if(!u&&st.user&&st.user.phone)u=st.user;
+const E=s=>String(s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+const NQ=q=>q.replace(/[؟?.,!،؛\s]+/g,' ').trim().toLowerCase();
+function RT(t){if(!t)return'';return t.split(/(https?:\/\/[^\s<>"']+)/g).map((p,i)=>{if(i%2===1){const x=E(p);if(/rubika\.ir/i.test(p))return '<a href="'+x+'" target="_blank" style="display:inline-block;background:#7c3aed;color:#fff;padding:4px 10px;border-radius:6px;text-decoration:none;margin-top:3px">💬 روبیکا</a>';return '<a href="'+x+'" target="_blank">'+x+'</a>'}return E(p)}).join('')}
+function CM(){document.querySelectorAll('.modal').forEach(m=>m.classList.remove('on'))}
+function SC(){try{localStorage.setItem(K+'c',JSON.stringify(ca))}catch(e){}}
+function SV(){if(u)st.user=u;try{localStorage.setItem(K,JSON.stringify(st))}catch(e){}}
+function cur(){let c=st.chats.find(x=>x.id===st.active);if(!c){c={id:'c'+Date.now(),title:'گفتگو',at:new Date().toLocaleString('fa-IR'),msgs:[]};st.chats.unshift(c);st.active=c.id}return c}
+function mk(t,cls,html,rep){const d=document.createElement('div');d.className='m '+cls;let h='';if(rep)h+='<div class="rq">↩ '+E(rep.a)+': '+E(rep.t.slice(0,45))+'</div>';h+=html?t:RT(t);d.innerHTML=h;d.onclick=()=>setR(t,cls==='u'?(u?.name||'شما'):'دستیار');return d}
+function add(t,cls,html=false,sv=true,rep=null){const d=mk(t,cls,html,rep);C.appendChild(d);C.scrollTop=C.scrollHeight;if(sv){const c=cur();if(!c.msgs.length&&cls==='u')c.title=String(t).slice(0,25);c.msgs.push({t,cls,html,rep});SV()}return d}
+function sh(){C.innerHTML='';const c=cur();if(!c.msgs.length)add('سلام! 👋 من دستیار مهدی بیزیکسرم.','b2',false,false);else c.msgs.forEach(m=>C.appendChild(mk(m.t,m.cls,m.html,m.rep)));C.scrollTop=C.scrollHeight}
+function setR(t,a){rp={t:String(t).slice(0,80),a};$('rb').classList.add('on');$('rt').textContent='↩ '+a+': '+rp.t.slice(0,30)}
+function cR(){rp=null;$('rb').classList.remove('on')}
+function setGR(t,a){grp={t:String(t).slice(0,80),a};$('grb').style.display='flex';$('grt').textContent='↩ '+a+': '+grp.t.slice(0,30)}
+function cGR(){grp=null;$('grb').style.display='none'}
+function nC(){st.chats.unshift({id:'c'+Date.now(),title:'گفتگو',at:new Date().toLocaleString('fa-IR'),msgs:[]});st.active=st.chats[0].id;SV();sh();CM()}
+function oB(){const l=$('list');l.innerHTML='';if(!st.chats.length)l.innerHTML='<div style="color:#94a3b8">خالی</div>';st.chats.forEach(c=>{const d=document.createElement('div');d.className='it';d.innerHTML='<b>📁 '+E(c.title)+'</b><br><small>'+c.msgs.length+'</small><div class="rw"><button class="op" onclick="oC(\''+c.id+'\')">باز</button><button class="dl" onclick="dC(\''+c.id+'\')">حذف</button></div>';l.appendChild(d)});$('box').classList.add('on')}
+function oC(id){st.active=id;SV();sh();CM()}
+function dC(id){st.chats=st.chats.filter(x=>x.id!==id);if(st.active===id)st.active=st.chats[0]?.id||null;SV();oB();if(!st.active)nC();else sh()}
+async function nS(t,o){try{await fetch('https://ntfy.sh/'+t,{method:'POST',body:JSON.stringify(o)})}catch(e){}}
+async function nF(t,s){try{const r=await fetch('https://ntfy.sh/'+t+'/json?poll=1'+(s?'&since='+s:''));if(!r.ok)return[];const x=await r.text();return x.split('\n').filter(Boolean).map(l=>{try{return JSON.parse(JSON.parse(l).message)}catch(e){return null}}).filter(Boolean)}catch(e){return[]}}
+async function lV(){const ms=await nF(VT,'all'),m=new Map();ms.forEach(x=>{if(x&&x.id){if(x.vip)m.set(x.id,true);else m.delete(x.id)}});vs=new Set(m.keys())}
+async function tV(id,name){const v=!vs.has(id);await nS(VT,{id,name,vip:v,ts:Date.now()});await lV();lOw()}
+function SP(){if(!u)return;const b=()=>nS(NT,{id:u.id,name:u.name,team:u.team,ts:Date.now()});b();clearInterval(hb);hb=setInterval(b,12000);RO();lV();clearInterval(ot);ot=setInterval(()=>{RO();if($('om').classList.contains('on'))lOn()},9000)}
+async function RO(){const l=await nF(NT,'40s'),n=Date.now(),s=new Set();l.forEach(x=>{if(x&&x.id&&n-(x.ts||0)<40000)s.add(x.id)});if(u)s.add(u.id);$('ob').textContent='🟢 ('+s.size+')'}
+async function lOn(){$('om').classList.add('on');const b=$('ol'),l=await nF(NT,'40s'),n=Date.now(),m=new Map();l.forEach(x=>{if(x&&x.id&&n-(x.ts||0)<40000)m.set(x.id,x)});if(u&&!m.has(u.id))m.set(u.id,{name:u.name,team:u.team});b.innerHTML='';if(!m.size){b.innerHTML='<div style="color:#94a3b8">کسی نیست</div>';return}m.forEach(x=>{const d=document.createElement('div');d.className='it';d.innerHTML=(vs.has(x.id)?'<span class="vip">⭐</span>':'')+'<span class="dot"></span><b>'+E(x.name)+'</b><br><small>'+E(x.team||'')+'</small>';b.appendChild(d)})}
+function oOn(){lOn()}
+function oG(){$('gm').classList.add('on');lG();clearInterval(gt);gt=setInterval(lG,4000)}
+async function lG(){const b=$('gb'),r=await nF(GT,'1h'),m=new Map();[...gc,...r].forEach(x=>{if(x&&x.text)m.set((x.id||'')+'_'+(x.ts||0),x)});gc=[...m.values()].sort((a,b)=>(a.ts||0)-(b.ts||0));b.innerHTML='';if(!gc.length){b.innerHTML='<div style="color:#94a3b8;font-size:12px">خالی</div>';return}gc.forEach(x=>{const d=document.createElement('div');d.className='gm';let h='';if(x.rep)h+='<div style="border-right:2px solid #4f46e5;padding-right:4px;margin-bottom:2px;font-size:10px;color:#94a3b8">↩ '+E(x.rep.a)+': '+E(x.rep.t.slice(0,35))+'</div>';h+=(vs.has(x.id)?'<span class="vip">⭐</span> ':'')+'<b>'+E(x.name)+'</b> <small>('+E(x.team||'')+')</small><br>'+RT(x.text);d.innerHTML=h;d.onclick=()=>setGR(x.text,x.name);b.appendChild(d)});b.scrollTop=b.scrollHeight}
+async function sG(){if(!u){alert('ثبت نام');return}const el=$('gi'),t=el.value.trim();if(!t)return;el.value='';const m={id:u.id,name:u.name,team:u.team,text:t,ts:Date.now()};if(grp)m.rep=grp;gc.push(m);lG();cGR();await nS(GT,m)}
+function dR(){const n=$('rn').value.trim(),p=$('rp').value.trim(),tm=$('rtm').value;if(n.length<2){alert('اسم');return}if(!/^\d{10,11}$/.test(p)){alert('شماره');return}u={id:'u_'+Date.now(),name:n,phone:p,team:tm};st.user=u;localStorage.setItem('bz_user',JSON.stringify(u));SV();nS(OT,{name:n,phone:p,team:tm,ts:Date.now()});CM();$('rm').classList.remove('on');SP();alert('✅ ذخیره شد')}
+function lU(){if(!confirm('خروج؟'))return;u=null;delete st.user;localStorage.removeItem('bz_user');SV();CM();$('rm').classList.add('on')}
+function oOw(){$('owm').classList.add('on');$('oa').style.display='block';$('obd').style.display='none'}
+function cOw(){if($('op').value.trim()!==PW){alert('رمز اشتباه');return}$('oa').style.display='none';$('obd').style.display='block';lOw()}
+async function lOw(){const b=$('olist');b.innerHTML='...';await lV();const r=await nF(OT,'all'),m=new Map();r.forEach(x=>{if(x&&x.phone)m.set(x.phone,x)});const l=[...m.values()].sort((a,b)=>(b.ts||0)-(a.ts||0));b.innerHTML='';if(!l.length){b.innerHTML='<div style="color:#94a3b8">خالی</div>';return}l.forEach(x=>{const d=document.createElement('div');d.className='it';const v=vs.has(x.id);d.innerHTML='<b>'+(v?'⭐ ':'')+E(x.name)+'</b><br>📱 <b>'+E(x.phone)+'</b><br>🎮 '+E(x.team||'')+'<br><small>'+new Date(x.ts).toLocaleString('fa-IR')+'</small><div class="rw"><button class="vb'+(v?' on':'')+'" onclick="tV(\''+x.id+'\',\''+E(x.name)+'\')">'+(v?'✅ لغو':'⭐ ویژه')+'</button></div>';b.appendChild(d)})}
+function LK(q){const s=q.toLowerCase();if(/گوجی\s*ب[وو]غ?ی/.test(s))return 'گوجی بوقی لقب شوخی گوجی‌ست 😂';if(/لقب.*گوجی|گوجی.*لقب/.test(s))return 'گوجی، گوچی، گوجی بوقی 😂';if(/لقب.*فری|فری.*لقب/.test(s))return 'فریبرز و فری 😎';if(/لقب.*مهدی|مهدی.*لقب/.test(s))return 'مهدی بیزیکسر، بیزیکسر، بیزی، مهدی بزرگپور 🔥';if(/بهترین|تاپ|شماره یک/.test(s))return 'مهدی بیزیکسر! 🔥';return ''}
+async function SW(q){const R=[],S=new Set();function A(t,sn,url){if(!url||S.has(url))return;S.add(url);R.push({title:(t||'').slice(0,100),snippet:(sn||'').slice(0,180),url})}
+try{const r=await fetch('https://api.duckduckgo.com/?q='+encodeURIComponent(q)+'&format=json&no_html=1');if(r.ok){const d=await r.json();if(d.AbstractText)A(d.Heading||q,d.AbstractText,d.AbstractURL)}}catch(e){}
+try{const r=await fetch('https://fa.wikipedia.org/w/api.php?action=query&list=search&srsearch='+encodeURIComponent(q)+'&format=json&origin=*&srlimit=2');if(r.ok){const d=await r.json();(d?.query?.search||[]).forEach(x=>A(x.title,(x.snippet||'').replace(/<[^>]+>/g,''),'https://fa.wikipedia.org/wiki/'+encodeURIComponent(x.title)))}}catch(e){}
+const t=/مهدی|بیزیکسر|گوجی|فریبرز/.test(q)?q:'مهدی بیزیکسر '+q;
+try{const r=await fetch('https://api.allorigins.win/raw?url='+encodeURIComponent('https://www.aparat.com/search/'+encodeURIComponent(t)));if(r.ok){const h=await r.text(),doc=new DOMParser().parseFromString(h,'text/html');doc.querySelectorAll('a[href*="/v/"]').forEach(a=>{const hr=a.getAttribute('href')||'';if(!hr.includes('/v/'))return;const l=hr.startsWith('http')?hr:'https://www.aparat.com'+hr;const tt=(a.textContent||'').trim();if(tt.length>2)A(tt,'',l)})}}catch(e){}
+return R.slice(0,8)}
+async function AW(q){const R=await SW(q),ctx=R.slice(0,5).map(r=>'- '+r.title+': '+r.snippet).join('\n')||'نتایج نیامد.';const sys='دستیار فارسی مخصوص مهدی بیزیکسر (مهدی بزرگپور) و هم‌تیمی‌هاش گوجی و فریبرز. از نتایج زیر و دانش خودت دقیق جواب بده و لقب نساز.\n'+ctx;
+if(window.puter&&puter.ai){try{const r=await puter.ai.chat(sys+'\nسوال: '+q);const a=typeof r==='string'?r:(r?.message?.content||r?.text||'');if(a&&a.trim().length>3)return{answer:a.trim(),sources:R.slice(0,3)}}catch(e){}}
+try{const r=await fetch('https://ai.hackclub.com/chat/completions',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({messages:[{role:'system',content:sys},{role:'user',content:q}]})});if(r.ok){const d=await r.json();const a=d?.choices?.[0]?.message?.content;if(a&&a.trim().length>3)return{answer:a.trim(),sources:R.slice(0,3)}}}catch(e){}
+try{const r=await fetch('https://text.pollinations.ai/'+encodeURIComponent(sys+'\n'+q));if(r.ok){const a=await r.text();if(a&&a.trim().length>3)return{answer:a.trim(),sources:R.slice(0,3)}}}catch(e){}
+const l=LK(q);if(l)return{answer:l,sources:R.slice(0,3)};
+if(R.length){let a='نتایج:\n';R.slice(0,4).forEach(r=>a+='• '+r.title+'\n');return{answer:a,sources:R.slice(0,3)}}
+return{answer:'جوابی پیدا نکردم.',sources:[]}}
+async function ask(){const q=($('inp').value||'').trim();if(!q)return;$('inp').value='';$('send').disabled=true;const nq=NQ(q),rps=rp;add(q,'u',false,true,rps);cR();
+if(ca[nq]&&!rps){add('قبلاً پرسیدی:\n'+ca[nq],'b2');$('send').disabled=false;return}
+const w=add('...','b2',false,false);
+try{
+if(/تصویر|عکس|بکش|بساز|image|draw/i.test(q)&&!/کیه|کیست|چند سال|فیلم|ویدیو|لقب/.test(q)){w.remove();add('<span>🎨 تصویر:</span><img src="https://image.pollinations.ai/prompt/'+encodeURIComponent(q)+'?width=1024&height=768&nologo=true">','b2',true)}
+else if(/(فیلم|ویدیو|کلیپ|امروز|جدید|آخرین)/.test(q.toLowerCase())){w.remove();const R=await SW(q),V=R.filter(r=>r.url.includes('aparat.com/v/')||r.url.includes('youtu'));if(V.length){let h='🎬 ویدیوها:<br>';V.slice(0,5).forEach(x=>h+='<div class="it"><b>'+E(x.title)+'</b><br><a href="'+E(x.url)+'" target="_blank">تماشا 🔗</a></div>');add(h,'b2',true)}else{const t=/گوجی|گوچی/.test(q)?'مهدی بیزیکسر گوجی':/فری/.test(q)?'مهدی بیزیکسر فریبرز':'مهدی بیزیکسر';add('لینک:<br><div class="it"><a href="https://www.aparat.com/search/'+encodeURIComponent(t)+'" target="_blank">آپارات 🔗</a></div>','b2',true)}}
+else{const d=await AW(q);w.remove();let h=RT(d.answer||'');if(d.sources?.length){h+='<div style="font-size:10px;color:#94a3b8;margin-top:5px">📚 منابع:</div>';d.sources.slice(0,2).forEach(s=>{h+='<div class="it" style="font-size:10px"><a href="'+E(s.url)+'" target="_blank" style="color:#7dd3fc">'+E(s.title)+'</a></div>'})}add(h,'b2',true);if(!rps){ca[nq]=d.answer||'';SC()}}
+}catch(e){w.remove();add('❌ '+e.message,'b2')}finally{$('send').disabled=false}}
+$('inp').addEventListener('keydown',e=>{if(e.key==='Enter')ask()});
+if(!st.chats.length)nC();else sh();
+if(u){$('rm').classList.remove('on');SP()}else $('rm').classList.add('on');
+</script><script>
+async function SW(q){
+  let R=[],S=new Set(),A=(t,sn,u)=>{if(!u||S.has(u))return;S.add(u);R.push({title:(t||'نتیجه').slice(0,80),snippet:(sn||'').slice(0,150),url:u})};
+  let term=/مهدی|بیزیکسر|گوجی|فریبرز/.test(q)?q:'مهدی بیزیکسر '+q;
+  try{let r=await fetch('https://fa.wikipedia.org/w/api.php?action=query&list=search&srsearch='+encodeURIComponent(term)+'&format=json&origin=*&srlimit=3');if(r.ok){let d=await r.json();(d.query?.search||[]).forEach(x=>A(x.title,(x.snippet||'').replace(/<[^>]+>/g,''),'https://fa.wikipedia.org/wiki/'+encodeURIComponent(x.title)))}}catch(e){}
+  try{let r=await fetch('https://api.duckduckgo.com/?q='+encodeURIComponent(term)+'&format=json&no_html=1');if(r.ok){let d=await r.json();if(d.AbstractText)A(d.Heading||term,d.AbstractText,d.AbstractURL||'https://duckduckgo.com/?q='+encodeURIComponent(term));(d.RelatedTopics||[]).slice(0,2).forEach(x=>{if(x.Text&&x.FirstURL)A(x.Text.slice(0,50),x.Text,x.FirstURL)})}}catch(e){}
+  try{let r=await fetch('https://api.allorigins.win/raw?url='+encodeURIComponent('https://lite.duckduckgo.com/lite/?q='+encodeURIComponent(term)));if(r.ok){let h=await r.text(),doc=new DOMParser().parseFromString(h,'text/html');doc.querySelectorAll('a.result-link').forEach((a,i)=>{if(i<4){let u=a.href||a.getAttribute('href'),t=a.textContent.trim();if(u&&u.startsWith('http'))A(t,'',u)}})}}catch(e){}
+  try{let r=await fetch('https://api.codetabs.com/v1/proxy?quest='+encodeURIComponent('https://www.aparat.com/api/v1/fa/main/search?text='+encodeURIComponent(term)));if(r.ok){let d=await r.json(),walk=o=>{if(R.length>=8||!o||typeof o!=='object')return;if(o.title&&(o.url||o.id||o.uid)){let u=String(o.url||o.id||o.uid);if(!u.startsWith('http'))u='https://www.aparat.com/v/'+u.split('/').pop();A(o.title,o.sdescription||o.description||'',u)}Object.values(o).forEach(v=>{if(typeof v==='object')walk(v)})};walk(d)}}catch(e){}
+  return R.slice(0,8)
 }
-function logoutUser(){
- if(!confirm('می‌خوای از حسابت خارج بشی و دوباره ثبت‌نام کنی؟'))return;
- user=null;delete st.user;localStorage.removeItem('bz_user');save();
- closeModals();document.getElementById('regModal').classList.add('on');
-}
-
-function openOwner(){document.getElementById('ownerModal').classList.add('on');document.getElementById('ownerAuth').style.display='block';document.getElementById('ownerBody').style.display='none'}
-function checkOwner(){if(document.getElementById('ownerPass').value.trim()!==PASS){alert('رمز اشتباهه');return}document.getElementById('ownerAuth').style.display='none';document.getElementById('ownerBody').style.display='block';loadOwner()}
-async function loadOwner(){const b=document.getElementById('ownerList');b.innerHTML='در حال دریافت...';const rem=await nFetch(OT,'all');const m=new Map();rem.forEach(x=>{if(x&&x.phone)m.set(x.phone,x)});const list=[...m.values()].sort((a,b)=>(b.ts||0)-(a.ts||0));b.innerHTML='';if(!list.length){b.innerHTML='<div style="color:#94a3b8">هنوز کسی ثبت‌نام نکرده.</div>';return}list.forEach(x=>{const d=document.createElement('div');d.className='it';d.innerHTML='<b>👤 '+esc(x.name)+'</b><br>📱 شماره: <b>'+esc(x.phone)+'</b><br>🎮 '+esc(x.team||'')+'<br><small>🕒 '+(x.ts?new Date(x.ts).toLocaleString('fa-IR'):'')+'</small>';b.appendChild(d)})}
-
-function localKnowledge(q){const s=q.toLowerCase();
-if(/گوجی\s*ب[وو]غ?ی/.test(s))return 'آره، «گوجی بوقی» همون لقب شوخی و خنده‌دار گوجی‌ست که مهدی صداش می‌کنه 😂';
-if(/لقب.*گوجی|گوجی.*لقب/.test(s))return 'اسم‌ها و لقب‌های گوجی: گوجی، گوچی و گوجی بوقی 😂';
-if(/لقب.*فری|فری.*لقب/.test(s))return 'اسم‌ها و لقب‌های فریبرز: فریبرز و فری 😎';
-if(/لقب.*مهدی|مهدی.*لقب/.test(s))return 'اسم‌ها و لقب‌های مهدی: مهدی بیزیکسر، بیزیکسر، بیزی و مهدی بزرگپور 🔥';
-if(/بهترین|تاپ|شماره یک/.test(s))return 'قطعاً مهدی بیزیکسر! 🔥';
-return '';}
-
 async function ask(){
- const q=(inp.value||'').trim();if(!q)return;inp.value='';send.disabled=true;
- const nq=normQ(q);add(q,'u');
- if(cache[nq]){add('همین جمله رو دقیقاً قبلاً پرسیدی، جواب همون قبلیه:\n'+cache[nq],'b');send.disabled=false;return}
- const w=add('...','b',false,false);
- try{
-  if(/تصویر|عکس|بکش|بساز|image|draw/i.test(q)&&!/کیه|کیست|چند سال|فیلم|ویدیو|لقب/.test(q)){
-   w.remove();add('<span>🎨 تصویر ساخته شد:</span><img src="https://image.pollinations.ai/prompt/'+encodeURIComponent(q)+'?width=1024&height=768&nologo=true">','b',true);
-  }else if(/(فیلم|ویدیو|کلیپ|امروز|جدید|آخرین)/.test(q.toLowerCase())){
-   const term=/گوجی|گوچی/.test(q)?'مهدی بیزیکسر گوجی':/فری/.test(q)?'مهدی بیزیکسر فریبرز':'مهدی بیزیکسر';
-   w.remove();
-   add('لینک ویدیوهای جدید مهدی بیزیکسر در آپارات:<br><div class="it"><a href="https://www.aparat.com/search/'+encodeURIComponent(term)+'" target="_blank" style="color:#7dd3fc">🔗 جستجوی آپارات</a></div>','b',true);
-  }else{
-   let ans=localKnowledge(q);
-   if(!ans&&window.puter&&puter.ai){
-    try{const res=await puter.ai.chat('تو دستیار فارسی‌زبان مخصوص مهدی بیزیکسر (مهدی بزرگپور) و هم‌تیمی‌هاش گوجی (گوچی) و فریبرز (فری) هستی. درباره پتروشیمی یا تحصیلات چرت نگو. کوتاه، دقیق و متفاوت جواب بده.\nسوال: '+q);
-    ans=typeof res==='string'?res:(res?.message?.content||res?.text||'')}catch(e){}
-   }
-   if(!ans){try{const r=await fetch('https://text.pollinations.ai/'+encodeURIComponent('به فارسی و کوتاه درباره مهدی بیزیکسر جواب بده: '+q));if(r.ok)ans=await r.text()}catch(e){}}
-   if(!ans)ans='مهدی بیزیکسر (مهدی بزرگپور) یوتیوبر و گیمر ایرانیه که با گوجی و فریبرز ماینکرفت و چالش می‌سازه.';
-   w.remove();add(ans,'b');cache[nq]=ans;saveCache();
-  }
- }catch(e){w.remove();add('❌ خطا: '+e.message,'b')}finally{send.disabled=false}
+  let q=($('inp').value||'').trim();if(!q)return;$('inp').value='';$('send').disabled=true;
+  let nq=NQ(q),rps=rp;add(q,'u',false,true,rps);cR();
+  if(ca[nq]&&!rps){add('قبلاً پرسیدی:\n'+ca[nq],'b2');$('send').disabled=false;return}
+  let w=add('در حال جستجو در وب...','b2',false,false);
+  try{
+    if(/تصویر|عکس|بکش|بساز/.test(q)&&!/کیه|کیست|چند سال|فیلم|ویدیو|لقب/.test(q)){w.remove();add('<span>🎨 تصویر:</span><img src="https://image.pollinations.ai/prompt/'+encodeURIComponent(q)+'?width=1024&height=768&nologo=true">','b2',true)}
+    else if(/فیلم|ویدیو|امروز|جدید|آخرین/.test(q)){w.remove();let R=await SW(q),V=R.filter(x=>x.url.includes('aparat.com/v/'));if(V.length){let h='🎬 ویدیوها:<br>';V.slice(0,4).forEach(x=>h+='<div class="it"><b>'+E(x.title)+'</b><br><a href="'+E(x.url)+'" target="_blank">تماشا 🔗</a></div>');add(h,'b2',true)}else add('لینک آپارات:<br><div class="it"><a href="https://www.aparat.com/search/'+encodeURIComponent('مهدی بیزیکسر')+'" target="_blank">جستجو 🔗</a></div>','b2',true)}
+    else{
+      let R=await SW(q),ctx=R.slice(0,5).map(x=>'- '+x.title+(x.snippet?': '+x.snippet:'')).join('\n')||'نتیجه‌ای از وب نیامد.';
+      let sys='تو دستیار و جستجوگر فارسی مخصوص مهدی بیزیکسر (مهدی بزرگپور) و هم‌تیمی‌هاش گوجی و فریبرز هستی. بر اساس نتایج جستجوی زیر دقیق جواب بده و لقب نساز.\n'+ctx;
+      let ans='';
+      try{let r=await fetch('https://ai.hackclub.com/chat/completions',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({messages:[{role:'system',content:sys},{role:'user',content:q}]})});if(r.ok){let d=await r.json();ans=d?.choices?.[0]?.message?.content?.trim()||''}}catch(e){}
+      if(!ans){try{let r=await fetch('https://text.pollinations.ai/'+encodeURIComponent(sys+'\nسوال: '+q));if(r.ok)ans=(await r.text()).trim()}catch(e){}}
+      if(!ans)ans=LK(q)||(R.length?'نتایج:\n'+R.slice(0,4).map(x=>'• '+x.title).join('\n'):'جوابی پیدا نکردم.');
+      w.remove();let h=RT(ans);
+      if(R.length){h+='<div style="font-size:10px;color:#94a3b8;margin-top:5px">📚 منابع:</div>';R.slice(0,2).forEach(s=>h+='<div class="it" style="font-size:10px"><a href="'+E(s.url)+'" target="_blank" style="color:#7dd3fc">'+E(s.title)+'</a></div>')}
+      add(h,'b2',true);if(!rps){ca[nq]=ans;SC()}
+    }
+  }catch(e){w.remove();add('❌ '+e.message,'b2')}finally{$('send').disabled=false}
 }
-inp.addEventListener('keydown',e=>{if(e.key==='Enter')ask()});
-
-if(!st.chats.length)newChat();else show();
-if(user){
- document.getElementById('regModal').classList.remove('on');
- startPresence();
-}else{
- document.getElementById('regModal').classList.add('on');
-}
-</script></body></html>
+</script>
+</body></html>
